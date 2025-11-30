@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沖繩四天三夜之旅 🌴</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; background-color: #f4f9fd; color: #333; padding-bottom: 80px;}
+        .header-image { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white; padding: 30px 20px; text-align: center; border-radius: 0 0 20px 20px; margin-bottom: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .nav-pills .nav-link.active { background-color: #ff7e5f; color: white; font-weight: bold; }
+        .nav-pills .nav-link { color: #555; border-radius: 20px; margin: 0 5px; }
+        .nav-scroller { overflow-x: auto; white-space: nowrap; padding-bottom: 10px; -webkit-overflow-scrolling: touch; }
+        
+        /* Timeline Styles */
+        .timeline { position: relative; padding-left: 30px; border-left: 2px dashed #ccc; margin-left: 10px; margin-top: 20px; }
+        .timeline-item { position: relative; margin-bottom: 30px; }
+        .timeline-icon { position: absolute; left: -39px; top: 0; width: 20px; height: 20px; background: white; border: 2px solid #ff7e5f; border-radius: 50%; }
+        .time-badge { font-size: 0.85rem; font-weight: bold; color: #ff7e5f; background: #fff0eb; padding: 2px 8px; border-radius: 4px; display: inline-block; margin-bottom: 5px; }
+        .card { border: none; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); transition: transform 0.2s; }
+        .card:active { transform: scale(0.98); }
+        .btn-map { background-color: #e3f2fd; color: #0d6efd; border: none; font-size: 0.9rem; width: 100%; text-align: left; margin-top: 5px; }
+        .btn-parking { background-color: #fff3cd; color: #856404; border: none; font-size: 0.9rem; width: 100%; text-align: left; margin-top: 5px; }
+        .alert-custom { border-radius: 10px; font-size: 0.9rem; }
+        
+        /* Image styling */
+        .img-fluid-rounded { border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin-bottom: 15px; }
+        .modal-body img { width: 100%; }
+        
+        /* Bottom Action Bar */
+        .bottom-nav { position: fixed; bottom: 0; left: 0; width: 100%; background: white; border-top: 1px solid #eee; display: flex; justify-content: space-around; padding: 10px 0; z-index: 1000; box-shadow: 0 -2px 10px rgba(0,0,0,0.05); }
+        .bottom-nav a { text-align: center; color: #888; text-decoration: none; font-size: 0.75rem; }
+        .bottom-nav a.active { color: #0d6efd; }
+        .bottom-nav i { font-size: 1.2rem; display: block; margin-bottom: 2px; }
+    </style>
+</head>
+<body>
+
+    <div class="header-image">
+        <h1><i class="fa-solid fa-plane-departure"></i> 沖繩之旅</h1>
+        <p class="mb-0">Jan 1st - Jan 4th</p>
+    </div>
+
+    <div class="container mb-3">
+        <div class="nav-scroller">
+            <ul class="nav nav-pills" id="pills-tab" role="tablist">
+                <li class="nav-item"><button class="nav-link active" id="day1-tab" data-bs-toggle="pill" data-bs-target="#day1" type="button">Day 1 (週四)</button></li>
+                <li class="nav-item"><button class="nav-link" id="day2-tab" data-bs-toggle="pill" data-bs-target="#day2" type="button">Day 2 (週五)</button></li>
+                <li class="nav-item"><button class="nav-link" id="day3-tab" data-bs-toggle="pill" data-bs-target="#day3" type="button">Day 3 (週六)</button></li>
+                <li class="nav-item"><button class="nav-link" id="day4-tab" data-bs-toggle="pill" data-bs-target="#day4" type="button">Day 4 (週日)</button></li>
+                <li class="nav-item"><button class="nav-link" id="maps-tab" data-bs-toggle="pill" data-bs-target="#maps" type="button">地圖集</button></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container tab-content" id="pills-tabContent">
+
+        <div class="tab-pane fade show active" id="day1" role="tabpanel">
+            <div class="alert alert-info shadow-sm"><i class="fa-solid fa-info-circle"></i> <strong>今日重點：</strong> 移動日、入住飯店、國際通宵夜。</div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">16:30</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">抵達桃園機場</h5>
+                        <p class="text-muted small mb-0">準備出發！檢查護照、Visit Japan Web。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">18:00 - 20:50</span>
+                    <div class="card p-3">
+                        <h5 class="card-title"><i class="fa-solid fa-plane"></i> 飛往那霸</h5>
+                        <p class="card-text">起飛 ➔ 降落那霸機場 (Naha Airport)</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">22:00</span>
+                    <div class="card p-3">
+                        <h5 class="card-title"><i class="fa-solid fa-hotel"></i> Check-in 入住</h5>
+                        <p class="mb-1"><strong>Nest Hotel Naha Nishi (ネストホテル那覇西)</strong></p>
+                        <button class="btn btn-sm btn-map" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Nest+Hotel+Naha+Nishi')"><i class="fa-solid fa-location-dot"></i> 導航至飯店</button>
+                        <div class="mt-2 p-2 bg-light rounded small">
+                            <i class="fa-solid fa-square-parking text-primary"></i> <strong>停車資訊：</strong> 1天1800日幣 (無上限)
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">22:20</span>
+                    <div class="card p-3">
+                        <h5 class="card-title"><i class="fa-solid fa-utensils"></i> 國際通宵夜</h5>
+                        <p class="mb-1"><strong>我謝ハル子酒場 (Gaja Haruko Sakaba)</strong></p>
+                        <button class="btn btn-sm btn-map" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Okinawan+Cuisine+Gaja+Haruko+Sakaba')"><i class="fa-solid fa-location-dot"></i> 導航至餐廳</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="day2" role="tabpanel">
+            <div class="alert alert-warning shadow-sm"><i class="fa-solid fa-car"></i> <strong>今日重點：</strong> 租車自駕南部、玉泉洞、殘波岬夕陽。</div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">08:00</span>
+                    <div class="card p-3 border-warning border-start border-4">
+                        <h5 class="card-title">OTS 臨空豐崎營業所 租車</h5>
+                        <p class="small text-muted mb-2">請攜帶台灣駕照、日文譯本。</p>
+                        <button class="btn btn-sm btn-map" onclick="window.open('https://www.google.com/maps/search/?api=1&query=OTS+Rinku+Toyosaki')"><i class="fa-solid fa-location-arrow"></i> 導航至 OTS</button>
+                    </div>
+                </div>
+                 <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">09:00</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">知念岬 (Chinen Cape)</h5>
+                        <button class="btn btn-sm btn-parking" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Chinen+Cape+Parking')"><i class="fa-solid fa-square-parking"></i> 停車場導航</button>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">10:30</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">沖繩世界 (玉泉洞)</h5>
+                        <p class="small mb-1">🎫 門票：2000日幣</p>
+                        <div class="badge bg-success">樂園免費停車場</div>
+                        <button class="btn btn-sm btn-map mt-2" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Okinawa+World')"><i class="fa-solid fa-map-pin"></i> 導航至此</button>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">12:30</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">午餐：Tarajisabira</h5>
+                        <p class="small text-muted">奧武島附近知名天婦羅/食堂</p>
+                         <button class="btn btn-sm btn-parking" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Tarajisabira+Okinawa')"><i class="fa-solid fa-square-parking"></i> 尋找周邊停車</button>
+                    </div>
+                </div>
+                 <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">13:30 - 13:40</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">糸滿魚市場 & 瀨長島</h5>
+                        <p class="small">吃海鮮、喝下午茶看飛機</p>
+                        <div class="accordion" id="accSenaga">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed py-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSenaga">
+                                        <i class="fa-solid fa-square-parking me-2"></i> 瀨長島停車攻略
+                                    </button>
+                                </h2>
+                                <div id="collapseSenaga" class="accordion-collapse collapse" data-bs-parent="#accSenaga">
+                                    <div class="accordion-body small">
+                                        人潮多時請往上開或停路邊合法區域。<br>
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Senagajima+Umikaji+Terrace+Parking" target="_blank">🔍 搜尋主要停車場</a><br>
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Senagajima+Roadside+Parking" target="_blank">🔍 搜尋路邊停車點</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">15:30</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">殘波岬公園 (爬燈塔)</h5>
+                        <p class="small text-danger"><i class="fa-solid fa-clock"></i> 燈塔只開放至 16:00</p>
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-sm btn-parking" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Cape+Zanpa+Parking')">📍 殘波岬免費停車場</button>
+                            <button class="btn btn-sm btn-outline-secondary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Grand+Mercure+Okinawa+Cape+Zanpa+Resort+Parking')">📍 美爵飯店旁免費停車場 (走20分)</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">17:30</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">美爵度假酒店 (Grand Mercure)</h5>
+                        <p class="small">看夕陽夜景 🌅</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="day3" role="tabpanel">
+            <div class="alert alert-danger shadow-sm">
+                <h5 class="alert-heading h6"><i class="fa-solid fa-swimmer"></i> <strong>青之洞窟浮潛 重要須知</strong></h5>
+                <ul class="mb-0 small ps-3">
+                    <li>集合點：<strong>沖繩藍潛水店</strong> (先報到)</li>
+                    <li>Map Code：<strong>206000575*40</strong></li>
+                    <li><strong>遲到10分鐘 = 取消</strong> (請預留塞車時間)</li>
+                    <li>自備：泳衣、毛巾、換洗衣物</li>
+                </ul>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">08:00</span>
+                    <div class="card p-3 border-danger border-start border-4">
+                        <h5 class="card-title">青之洞窟浮潛</h5>
+                        <p class="small mb-2"><strong>流程：</strong>店裡報到繳費 ➔ 自駕去真榮田岬停車場 (5分鐘) ➔ 找彩繪車教練 ➔ 活動 ➔ 現地解散。</p>
+                        <div class="btn-group w-100">
+                            <a href="https://goo.gl/maps/DQjNQtxThpfU2mBy5" target="_blank" class="btn btn-primary btn-sm">📍 導航到潛水店</a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Maeda+Point+Parking" target="_blank" class="btn btn-outline-primary btn-sm">📍 真榮田岬停車場</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">11:30</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">午餐：和食のぶ (Nobu)</h5>
+                        <p class="small">恩納村海鮮、阿古豬</p>
+                        <div class="badge bg-success">店門口有免費停車場</div>
+                         <button class="btn btn-sm btn-map mt-2" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Okinawa+Onna+Nobu+Restaurant')"><i class="fa-solid fa-utensils"></i> 導航至餐廳</button>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">12:40</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">喜來登度假酒店 (Sheraton)</h5>
+                        <p class="small">Beach Zip-line、海灘散步</p>
+                        <div class="alert alert-light border small p-2 mb-0">
+                            <strong>停車：</strong> 1小時 600日圓
+                        </div>
+                        <button class="btn btn-sm btn-map mt-1" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Sheraton+Okinawa+Sunmarina+Resort')">📍 導航出發</button>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">15:20 (Optional)</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">AEON MALL Rycom</h5>
+                        <p class="small text-muted">看心情決定，或直奔美國村</p>
+                        <button class="btn btn-sm btn-map" onclick="window.open('https://www.google.com/maps/search/?api=1&query=AEON+MALL+Okinawa+Rycom')">📍 永旺夢樂城</button>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">16:40</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">美國村 (American Village)</h5>
+                        <p class="small mb-2">日落沙灘、Blue Seal、A&W 漢堡</p>
+                        
+                        <button class="btn btn-outline-primary btn-sm w-100 mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#mapAmerican" aria-expanded="false">
+                            <i class="fa-solid fa-map"></i> 查看美國村地圖
+                        </button>
+                        <div class="collapse" id="mapAmerican">
+                            <div class="card card-body p-0 border-0">
+                                <img src="american_village_map.jpg" alt="請放入american_village_map.jpg" class="img-fluid rounded">
+                                <small class="text-muted text-center d-block">來源：您的上傳圖片</small>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-sm btn-parking" onclick="window.open('https://www.google.com/maps/search/?api=1&query=American+Village+Parking')"><i class="fa-solid fa-square-parking"></i> 美國村停車場</button>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">19:00</span>
+                    <div class="card p-3 border-warning border-start border-4">
+                        <h5 class="card-title">OTS 還車</h5>
+                        <p class="small text-muted">還車前請記得加滿油！</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">20:20</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">晚餐：Buchi Kumojiten ぶち</h5>
+                         <button class="btn btn-sm btn-map" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Buchi+Kumojiten+Okinawa')"><i class="fa-solid fa-utensils"></i> 導航至餐廳</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="day4" role="tabpanel">
+            <div class="alert alert-success shadow-sm"><i class="fa-solid fa-train"></i> <strong>今日重點：</strong> 單軌列車遊那霸、首里城、回程。</div>
+            
+            <div class="card mb-4 shadow-sm">
+                <div class="card-header bg-success text-white">
+                    <i class="fa-solid fa-map"></i> 單軌捷運資訊
+                </div>
+                <div class="card-body">
+                    <p class="small">
+                        <strong>票券：</strong> 西瓜卡 (Suica)、OKICA、紙本票皆可。<br>
+                        <strong>時間：</strong> 06:00 - 23:30 (班距 5-15分)<br>
+                        <a href="https://www.yui-rail.co.jp/tc/" target="_blank">🔗 官方時刻表查詢</a>
+                    </p>
+                    <h6 class="fw-bold">捷運景點圖</h6>
+                    <img src="monorail_map_cute.jpg" alt="請放入monorail_map_cute.jpg" class="img-fluid-rounded w-100 mb-3">
+                    <h6 class="fw-bold">路線圖</h6>
+                    <img src="monorail_route.jpg" alt="請放入monorail_route.jpg" class="img-fluid-rounded w-100">
+                </div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">09:00</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">首里城 & 國際通</h5>
+                        <p class="small">單軌散策：首里站 (首里城)、牧志/縣廳前 (國際通)</p>
+                        <button class="btn btn-sm btn-map" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Shurijo+Castle')">📍 導航至首里城</button>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">14:00</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">抵達那霸機場</h5>
+                        <p class="small text-muted">預留時間逛機場國內線商店 (伴手禮)</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <span class="time-badge">16:50</span>
+                    <div class="card p-3">
+                        <h5 class="card-title">登機返台 👋</h5>
+                        <p class="mb-0">17:35 起飛</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="maps" role="tabpanel">
+            <h5 class="mb-3">行程相關地圖</h5>
+            <div class="card mb-3">
+                <div class="card-body p-2">
+                    <h6>單軌景點地圖</h6>
+                    <img src="monorail_map_cute.jpg" class="img-fluid rounded" alt="Map 1">
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="card-body p-2">
+                    <h6>美國村地圖</h6>
+                    <img src="american_village_map.jpg" class="img-fluid rounded" alt="Map 2">
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="card-body p-2">
+                    <h6>單軌路線圖</h6>
+                    <img src="monorail_route.jpg" class="img-fluid rounded" alt="Map 3">
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="bottom-nav">
+        <a href="#" onclick="document.getElementById('day1-tab').click(); return false;">
+            <i class="fa-solid fa-plane-arrival"></i>Day 1
+        </a>
+        <a href="#" onclick="document.getElementById('day2-tab').click(); return false;">
+            <i class="fa-solid fa-car"></i>Day 2
+        </a>
+        <a href="#" onclick="document.getElementById('day3-tab').click(); return false;">
+            <i class="fa-solid fa-water"></i>Day 3
+        </a>
+        <a href="#" onclick="document.getElementById('day4-tab').click(); return false;">
+            <i class="fa-solid fa-train"></i>Day 4
+        </a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
